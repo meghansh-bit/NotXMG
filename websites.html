@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07080b">
+  <title>Websites I’ve Built — NOTXMG</title>
+  <meta name="description" content="A collection of websites and digital experiences built by NOTXMG.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:#07080b;color:#f4f5f7;font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,rgba(73,106,170,.17),transparent 42%),radial-gradient(ellipse at 90% 60%,rgba(65,153,173,.07),transparent 32%),#07080b}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 44px));margin:auto}
+    .nav{position:sticky;top:14px;z-index:5;width:min(1060px,calc(100% - 28px));margin:14px auto 0;min-height:58px;padding:8px 12px 8px 22px;display:flex;align-items:center;justify-content:space-between;border:1px solid rgba(255,255,255,.1);border-radius:999px;background:rgba(10,12,17,.78);backdrop-filter:blur(22px)}
+    .brand{font-size:15px;font-weight:700;letter-spacing:-.04em}.brand span{color:#9ebfff}.back{font-size:12px;color:#b9c4d3;padding:10px 15px;border:1px solid rgba(255,255,255,.12);border-radius:30px}
+    .hero{text-align:center;padding:105px 0 65px}.eyebrow{font:10px "DM Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:#a9b7ca}
+    h1{font-size:clamp(43px,8vw,82px);line-height:1;letter-spacing:-.075em;font-weight:600;margin:18px 0}
+    h1 span{background:linear-gradient(100deg,#f6f8fc 10%,#a9c8ff 52%,#8fe8ed 95%);background-clip:text;-webkit-background-clip:text;color:transparent}
+    .intro{max-width:550px;margin:auto;color:#9ba3b1;font-size:14px;line-height:1.8}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-bottom:100px}
+    .card{position:relative;min-height:370px;border:1px solid rgba(255,255,255,.1);border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#111722,#090c12 68%);display:flex;flex-direction:column;justify-content:space-between;transition:transform .3s,border-color .3s,box-shadow .3s}
+    .card:hover{transform:translateY(-5px);border-color:rgba(169,200,255,.32);box-shadow:0 24px 70px rgba(0,0,0,.32)}
+    .top{padding:24px 25px 0;display:flex;justify-content:space-between;align-items:center}.index{font:10px "DM Mono",monospace;letter-spacing:.16em;color:#8490a0}
+    .arrow{width:34px;height:34px;border:1px solid rgba(255,255,255,.16);border-radius:50%;display:grid;place-items:center;color:#dce7f7}
+    .art{position:absolute;inset:68px 22px 100px;display:grid;place-items:center;overflow:hidden}.art:before{content:"";position:absolute;width:80%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(93,146,205,.2),transparent 67%);filter:blur(10px)}
+    .browser{position:relative;width:88%;height:78%;border:1px solid rgba(180,205,240,.2);border-radius:12px;background:linear-gradient(150deg,rgba(25,35,51,.94),rgba(7,11,17,.96));box-shadow:0 35px 80px rgba(0,0,0,.45);transform:perspective(900px) rotateY(-9deg) rotateX(4deg);overflow:hidden}
+    .bar{height:27px;border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:center;gap:5px;padding:0 11px}.bar i{width:5px;height:5px;border-radius:50%;background:#69788d}
+    .screen{padding:8%}.screen small{font:8px "DM Mono",monospace;color:#87a9d5;letter-spacing:.16em}.screen strong{display:block;font-size:clamp(18px,3vw,29px);line-height:1.1;letter-spacing:-.05em;margin:12px 0}.line{height:5px;width:72%;background:rgba(190,210,240,.13);border-radius:5px;margin:7px 0}.line.short{width:42%}
+    .mark{position:absolute;right:10%;bottom:8%;font-size:clamp(54px,9vw,100px);font-weight:700;letter-spacing:-.1em;color:rgba(173,204,255,.13)}
+    .soon{position:relative;z-index:2;border:1px solid rgba(169,200,255,.2);border-radius:16px;padding:28px 35px;text-align:center;background:rgba(169,200,255,.035);color:#a9c8ff;font:11px "DM Mono",monospace;letter-spacing:.16em}
+    .copy{position:relative;z-index:2;padding:24px 25px 26px;background:linear-gradient(0deg,rgba(6,8,12,.97),rgba(6,8,12,.58),transparent)}
+    .copy h2{font-size:24px;letter-spacing:-.045em;margin:6px 0}.copy p{font-size:12px;color:#929baa;max-width:440px;margin:0}
+    .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.tags span{font:9px "DM Mono",monospace;color:#a8b4c5;padding:6px 9px;border:1px solid rgba(255,255,255,.1);border-radius:30px;background:rgba(255,255,255,.035)}
+    .footer{border-top:1px solid rgba(255,255,255,.07);padding:24px 0 34px;color:#6f7886;font:10px "DM Mono",monospace;letter-spacing:.06em}.footerin{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer a{color:#aeb8c7}
+    @media(max-width:680px){.hero{padding:80px 0 45px}.grid{grid-template-columns:1fr}.card{min-height:360px}.wrap{width:calc(100% - 30px)}}
+  </style>
+</head>
+<body>
+  <header class="nav"><a class="brand" href="/">NOTXMG<span>.</span></a><a class="back" href="/#work">← Back to portfolio</a></header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">MY WEB PORTFOLIO / SELECTED BUILDS</div>
+      <h1>Websites I’ve <span>built.</span></h1>
+      <p class="intro">A growing collection of websites and digital experiences I’ve designed and developed. More projects will appear here as they launch.</p>
+    </section>
+    <section class="grid" aria-label="Websites">
+      <a class="card" href="https://veldoramc.vercel.app/" target="_blank" rel="noopener noreferrer">
+        <div class="top"><span class="index">WEBSITE / 001</span><span class="arrow">↗</span></div>
+        <div class="art">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="screen"><small>VELDORAMC / NETWORK</small><strong>A world beyond<br>the ordinary.</strong><div class="line"></div><div class="line short"></div></div></div>
+          <div class="mark">VMC</div>
+        </div>
+        <div class="copy"><div class="eyebrow">MINECRAFT NETWORK</div><h2>VeldoraMC</h2><p>A multiplayer Minecraft network with custom gameplay, server systems and a community-focused experience.</p><div class="tags"><span>Live website</span><span>Minecraft</span><span>Open ↗</span></div></div>
+      </a>
+      <article class="card">
+        <div class="top"><span class="index">WEBSITE / 002</span><span class="arrow">↗</span></div>
+        <div class="art"><div class="soon">COMING<br>SOON</div></div>
+        <div class="copy"><div class="eyebrow">WEB DESIGN & DEVELOPMENT</div><h2>Naturals 2</h2><p>A website project currently in development. Its live link will be added here once it launches.</p><div class="tags"><span>In progress</span><span>Coming soon</span></div></div>
+      </article>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footerin"><span>© <span id="year"></span> NOTXMG / MEGHANSH MITTAL</span><span><a href="https://github.com/meghansh-bit" target="_blank" rel="noopener noreferrer">GITHUB</a> · <a href="https://www.youtube.com/@notxmg_yt" target="_blank" rel="noopener noreferrer">YOUTUBE</a></span><a href="/">HOME ↑</a></div></footer>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
